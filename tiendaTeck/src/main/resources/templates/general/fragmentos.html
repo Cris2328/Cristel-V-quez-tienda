@@ -62,6 +62,13 @@
                 </ul>
                 <div id="resultBlock">
                 </div> 
+                <ul class="navbar-nav" sec:authorize="!isAuthenticated()">
+                    <li class="nav-item"><a class="nav-link" th:href="@{/login}"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+                <ul class="navbar-nav" sec:authorize="isAuthenticated()">
+                    <li class="nav-item"><span class="nav-link"><i class="fas fa-user"></i> <span sec:authentication="name"></span></span></li>
+                    <li class="nav-item"><form method="post" th:action="@{/logout}"><button type="submit" class="btn nav-link"><i class="fas fa-sign-out-alt"></i> Logout</button></form></li>
+                </ul>
             </div>
         </div>
     </nav>
