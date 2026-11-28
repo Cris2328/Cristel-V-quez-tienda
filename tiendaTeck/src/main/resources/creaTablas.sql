@@ -258,7 +258,7 @@ INSERT INTO constante (atributo,valor) VALUES
 ('dominio','localhost'),
 ('dolar','520.75'),
 ('paypal.client-id','AaDNEUcELb-wQi6_MOboN0a1Ug4BnD4Z2T2-_KIoDjIb8Rif6525nvRhDu-MS-YdKQ8PJqZi7R6T6e_k'),
-('paypal.client-secret','EKBpJ1oXlwfcp60KyF9ednFM4i9G_RkzgPCpDXo_NbQbaO_bICxhs_a_mnepi7524BQeK_qdNPRmLt71'),
+('paypal.client-secret','CONFIGURAR_LOCALMENTE'),
 ('paypal.mode','sandbox'),
 ('url_paypal_cancel','http://localhost/payment/cancel'),
 ('url_paypal_success','http://localhost/payment/success'),

@@ -1,0 +1,1 @@
+Coloque aquí su archivo JSON privado de Firebase, con el nombre configurado en application.properties. No lo suba a GitHub.
